@@ -1,16 +1,48 @@
-# React + Vite
+# 🍽️ Recipe Blog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A recipe blog built with React, displaying a collection of delicious recipes with detailed instructions, ingredients, and nutritional information.
 
-Currently, two official plugins are available:
+## 📸 Screenshots
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Homepage
+![Homepage]<img width="1290" height="930" alt="projet-recette" src="https://github.com/user-attachments/assets/fe28f768-9722-455a-9131-26ddf811e3a5" />
 
-## React Compiler
+### Recipe Detail
+![Recipe Detail]<img width="865" height="918" alt="detail-recette" src="https://github.com/user-attachments/assets/3dc32a35-6da4-4bc5-bef5-0f7679eac929" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 📋 Browse a collection of recipes with images, cooking time, and calories
+- 🏷️ Filter recipes by category (Italian, Asian, American, Mexican, Mediterranean)
+- 📖 View detailed recipe pages with instructions, ingredients, and info
+- ⭐ Rating system for each recipe
+- 🎯 Difficulty level indicator (Easy, Medium)
+- 📱 Fully responsive design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+</p>
+
+
+## 📁 Project Structure
+```
+mini-projet-blog-recette/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── data/
+│   ├── App.js
+│   └── index.js
+├── package.json
+└── README.md
+```
+
+## 👤 Author
+
+**Marlonn Gillet** - [GitHub](https://github.com/Yazreyy)
