@@ -5,10 +5,10 @@ A recipe blog built with React, displaying a collection of delicious recipes wit
 ##  Screenshots
 
 ### Homepage
-![Homepage]<img width="1290" height="930" alt="projet-recette" src="https://github.com/user-attachments/assets/fe28f768-9722-455a-9131-26ddf811e3a5" />
+<img width="1290" height="930" alt="projet-recette" src="https://github.com/user-attachments/assets/fe28f768-9722-455a-9131-26ddf811e3a5" />
 
 ### Recipe Detail
-![Recipe Detail]<img width="865" height="918" alt="detail-recette" src="https://github.com/user-attachments/assets/3dc32a35-6da4-4bc5-bef5-0f7679eac929" />
+<img width="865" height="918" alt="detail-recette" src="https://github.com/user-attachments/assets/3dc32a35-6da4-4bc5-bef5-0f7679eac929" />
 
 ##  Features
 
